@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "BOYSSSMP.aternos.me",
-    "port": 19049,
+    "port":19049,
     "version": "1.21.1"
   },
   "position": {
