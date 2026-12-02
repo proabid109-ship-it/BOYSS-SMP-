@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Lapatasmp-4tKj.aternos.me:37268",
+    "ip": "Lapatasmp-4tKj.aternos.me",
     "port":37268,
     "version": "1.21.1"
   },
