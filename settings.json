@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "1111111111111",
-    "port":37268,
+    "ip": "bd-network1.mcsh.gg",
+    "port":19132,
     "version": "1.21.1"
   },
   "position": {
