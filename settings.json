@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "bd-network1.mcsh.gg",
-    "port":19132,
+    "ip": "PVPonly.aternos.me",
+    "port":27018,
     "version": "1.21.1"
   },
   "position": {
